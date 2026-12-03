@@ -97,6 +97,7 @@ html {
 .game-info {
     display: grid;
     grid-column: 2 / -2;
+    color: #fff;
 }
 
 .game-info h1 {
