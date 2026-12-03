@@ -108,4 +108,7 @@ html {
 .game-info iframe {
     margin: 0 auto;
     border-radius: 1.5rem;
+    grid-column: 1 / -1;
+    min-width: 80%;
+    height: 220px;
 }
