@@ -1,0 +1,62 @@
+@import "global.css";
+@import "header.css";
+@import "footer.css";
+
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--dark-blue) lightblue;
+    background: #000d70;
+    background: linear-gradient(74deg, rgba(0, 13, 112, 1) 10%, rgba(0, 47, 255, 1) 60%);
+}
+
+.tier-hero {
+    background-color: #fff;
+    grid-column: 1 / -1;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.tier-hero img {
+    width: 10rem;
+}
+
+#tier-hero-title {
+    font-size: 2rem;
+}
+
+.tier-hero-content {
+    padding: 1rem;
+}
+
+.tier-hero-content p {
+    font-style: italic;
+}
+
+.thc-blue {
+    color: blue;
+}
+
+.game-content {
+    display: grid;
+    grid-column: 2 / -2;
+    justify-content: space-between;
+    box-shadow: 0 0 0 0.6px;
+}
+
+.game-content-tabs {
+    align-content: space-evenly;
+}
+
+.game-content-tabs button {
+    padding: 1rem;
+    border-color: transparent;
+    background-color: transparent;
+    font-size: 1.2rem;
+}
+
+.game-content-tabs button:hover {
+    color: #fff;
+    box-shadow: 2px 1px;
+}
