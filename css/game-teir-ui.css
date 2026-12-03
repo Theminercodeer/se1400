@@ -65,7 +65,6 @@ html {
 .tier-info {
     display: grid;
     grid-column: 2 / -2;
-    justify-self: center;
     padding: 1rem;
 }
 
@@ -75,7 +74,22 @@ html {
     padding-bottom: 1rem;
 }
 
-.tier-info img {
+.tier-info h2 {
+    font-size: 1.5rem;
+}
+
+.tier-info ul {
+    padding: 3rem;
+    
+}
+
+.tier-info li { 
+    padding: 0.4rem;
+    list-style: decimal;
+}
+
+.tier-info img {    
+    justify-self: center;
     width: 25rem;
     margin: 0 auto;
 }
@@ -83,4 +97,15 @@ html {
 .game-info {
     display: grid;
     grid-column: 2 / -2;
+}
+
+.game-info h1 {
+    text-align: center;
+    font-size: 2rem;
+    padding-bottom: 1rem
+}
+
+.game-info iframe {
+    margin: 0 auto;
+    border-radius: 1.5rem;
 }
