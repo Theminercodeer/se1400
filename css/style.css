@@ -23,6 +23,7 @@ html {
     padding: 2rem;
     grid-column: 3 / -3;
     background-color: var(--dark-blue);
+    color: #fff;
 }
 
 .about-section {
@@ -107,4 +108,8 @@ h4 {
 
 
 
-
+@media (max-width: 400px) {
+    .home-info-wrapper {
+        grid-column: 1 / -1;
+    }
+}

@@ -66,6 +66,7 @@ html {
     display: grid;
     grid-column: 2 / -2;
     padding: 1rem;
+    color: #fff;
 }
 
 .tier-info h1 {
