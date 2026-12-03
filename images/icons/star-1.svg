@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 100">
+  <defs>
+    <style>
+      .cls-1{fill:#fbff85;stroke:#ffe942;stroke-miterlimit:10}
+      .cls-2{fill:#ffffff;stroke:#ffe942;stroke-miterlimit:10}
+      .cls-3{fill:#ffffff;stroke:#e6d943;stroke-miterlimit:10}
+      .cls-4{fill:none;stroke:#ffe942;stroke-width:2;stroke-miterlimit:10}
+      .cls-5{fill:#fbff85;stroke:#fbff85;stroke-miterlimit:10}
+      .cls-6{opacity:0}
+      .cls-7{fill:none;stroke:#fbff85;stroke-miterlimit:10}
+    </style>
+  </defs>
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="46.472,36.747 33.71,35.122 25.137,44.713 22.739,32.073 10.967,26.883 22.247,20.697 23.546,7.898 32.915,16.714 45.489,13.994 40,25.629" class="cls-1"/>
+    <polygon points="97.788,80.659 85.026,79.034 76.452,88.625 74.054,75.986 62.283,70.795 73.563,64.609 74.861,51.81 84.231,60.626 96.805,57.906 91.315,69.541" class="cls-2"/>
+    <polygon points="148.541,33.759 135.779,32.133 127.205,41.725 124.808,29.085 113.036,23.895 124.316,17.709 125.615,4.91 134.984,13.726 147.558,11.006 142.069,22.641" class="cls-2"/>
+    <polygon points="211.85,82.332 199.088,80.707 190.514,90.298 188.116,77.659 176.345,72.468 187.625,66.282 188.923,53.483 198.292,62.299 210.867,59.579 205.377,71.214" class="cls-3"/>
+    <polygon points="283.903,53.062 271.141,51.436 262.567,61.028 260.17,48.388 248.398,43.198 259.678,37.012 260.977,24.212 270.346,33.029 282.92,30.309 277.431,41.944" class="cls-3"/>
+    <line x1="46.472" y1="42.964" x2="58.956" y2="55.838" class="cls-4"/>
+    <line x1="96.805" y1="50" x2="111.644" y2="40.292" class="cls-4"/>
+    <line x1="151.165" y1="41.944" x2="169.815" y2="56.886" class="cls-4"/>
+    <line x1="224.653" y1="66.162" x2="245.26" y2="57.357" class="cls-4"/>
+    <g>
+      <g>
+        <path d="M44.655 25.435 L52.571 18.991 Z" class="cls-5"/>
+        <path d="M52.571 18.991 L53.434 23.887 Z" class="cls-5"/>
+        <path d="M53.434 23.887 L54.097 27.644 Z" class="cls-5"/>
+        <path d="M54.097 27.644 L44.655 25.435 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M33.837 12.937 L32.215 2.859 Z" class="cls-5"/>
+        <path d="M32.215 2.859 L36.886 4.559 Z" class="cls-5"/>
+        <path d="M36.886 4.559 L40.472 5.864 Z" class="cls-5"/>
+        <path d="M40.472 5.864 L33.837 12.937 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M35.087 37.779 L42.807 44.456 Z" class="cls-5"/>
+        <path d="M42.807 44.456 L38.136 46.156 Z" class="cls-5"/>
+        <path d="M38.136 46.156 L34.55 47.461 Z" class="cls-5"/>
+        <path d="M34.55 47.461 L35.087 37.779 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M19.653 34.182 L9.447 34.334 Z" class="cls-5"/>
+        <path d="M9.447 34.334 L11.933 38.64 Z" class="cls-5"/>
+        <path d="M11.933 38.64 L13.84 41.944 Z" class="cls-5"/>
+        <path d="M13.84 41.944 L19.653 34.182 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M18.534 17.695 L8.477 15.948 Z" class="cls-5"/>
+        <path d="M8.477 15.948 L11.606 12.085 Z" class="cls-5"/>
+        <path d="M11.606 12.085 L14.007 9.119 Z" class="cls-5"/>
+        <path d="M14.007 9.119 L18.534 17.695 Z" class="cls-5"/>
+      </g>
+    </g>
+    <g class="cls-6">
+      <g>
+        <path d="M146.257 22.487 L154.173 16.043 Z" class="cls-7"/>
+        <path d="M154.173 16.043 L155.037 20.939 Z" class="cls-7"/>
+        <path d="M155.037 20.939 L155.699 24.697 Z" class="cls-7"/>
+        <path d="M155.699 24.697 L146.257 22.487 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M135.439 9.989 L133.817 -0.088 Z" class="cls-7"/>
+        <path d="M133.817 -0.088 L138.488 1.612 Z" class="cls-7"/>
+        <path d="M138.488 1.612 L142.074 2.917 Z" class="cls-7"/>
+        <path d="M142.074 2.917 L135.439 9.989 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M136.689 34.831 L144.409 41.508 Z" class="cls-7"/>
+        <path d="M144.409 41.508 L139.738 43.209 Z" class="cls-7"/>
+        <path d="M139.738 43.209 L136.153 44.514 Z" class="cls-7"/>
+        <path d="M136.153 44.514 L136.689 34.831 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M121.255 31.235 L111.049 31.387 Z" class="cls-7"/>
+        <path d="M111.049 31.387 L113.535 35.692 Z" class="cls-7"/>
+        <path d="M113.535 35.692 L115.442 38.997 Z" class="cls-7"/>
+        <path d="M115.442 38.997 L121.255 31.235 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M120.136 14.748 L110.08 13.001 Z" class="cls-7"/>
+        <path d="M110.08 13.001 L113.208 9.137 Z" class="cls-7"/>
+        <path d="M113.208 9.137 L115.609 6.172 Z" class="cls-7"/>
+        <path d="M115.609 6.172 L120.136 14.748 Z" class="cls-7"/>
+      </g>
+    </g>
+    <g class="cls-6">
+      <g>
+        <path d="M209.525 71.489 L217.441 65.045 Z" class="cls-7"/>
+        <path d="M217.441 65.045 L218.305 69.941 Z" class="cls-7"/>
+        <path d="M218.305 69.941 L218.967 73.698 Z" class="cls-7"/>
+        <path d="M218.967 73.698 L209.525 71.489 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M198.707 58.991 L197.085 48.913 Z" class="cls-7"/>
+        <path d="M197.085 48.913 L201.756 50.613 Z" class="cls-7"/>
+        <path d="M201.756 50.613 L205.342 51.918 Z" class="cls-7"/>
+        <path d="M205.342 51.918 L198.707 58.991 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M199.957 83.833 L207.678 90.51 Z" class="cls-7"/>
+        <path d="M207.678 90.51 L203.006 92.21 Z" class="cls-7"/>
+        <path d="M203.006 92.21 L199.421 93.515 Z" class="cls-7"/>
+        <path d="M199.421 93.515 L199.957 83.833 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M184.524 80.236 L174.317 80.388 Z" class="cls-7"/>
+        <path d="M174.317 80.388 L176.803 84.694 Z" class="cls-7"/>
+        <path d="M176.803 84.694 L178.711 87.998 Z" class="cls-7"/>
+        <path d="M178.711 87.998 L184.524 80.236 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M183.405 63.749 L173.348 62.002 Z" class="cls-7"/>
+        <path d="M173.348 62.002 L176.476 58.138 Z" class="cls-7"/>
+        <path d="M176.476 58.138 L178.878 55.173 Z" class="cls-7"/>
+        <path d="M178.878 55.173 L183.405 63.749 Z" class="cls-7"/>
+      </g>
+    </g>
+    <g class="cls-6">
+      <g>
+        <path d="M281.437 42.633 L289.354 36.189 Z" class="cls-7"/>
+        <path d="M289.354 36.189 L290.217 41.085 Z" class="cls-7"/>
+        <path d="M290.217 41.085 L290.88 44.843 Z" class="cls-7"/>
+        <path d="M290.88 44.843 L281.437 42.633 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M270.62 30.135 L268.997 20.058 Z" class="cls-7"/>
+        <path d="M268.997 20.058 L273.669 21.758 Z" class="cls-7"/>
+        <path d="M273.669 21.758 L277.254 23.063 Z" class="cls-7"/>
+        <path d="M277.254 23.063 L270.62 30.135 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M271.869 54.977 L279.59 61.654 Z" class="cls-7"/>
+        <path d="M279.59 61.654 L274.918 63.355 Z" class="cls-7"/>
+        <path d="M274.918 63.355 L271.333 64.66 Z" class="cls-7"/>
+        <path d="M271.333 64.66 L271.869 54.977 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M256.436 51.381 L246.229 51.533 Z" class="cls-7"/>
+        <path d="M246.229 51.533 L248.715 55.838 Z" class="cls-7"/>
+        <path d="M248.715 55.838 L250.623 59.142 Z" class="cls-7"/>
+        <path d="M250.623 59.142 L256.436 51.381 Z" class="cls-7"/>
+      </g>
+      <g>
+        <path d="M255.317 34.893 L245.26 33.147 Z" class="cls-7"/>
+        <path d="M245.26 33.147 L248.389 29.283 Z" class="cls-7"/>
+        <path d="M248.389 29.283 L250.79 26.318 Z" class="cls-7"/>
+        <path d="M250.79 26.318 L255.317 34.893 Z" class="cls-7"/>
+      </g>
+    </g>
+    <g class="cls-6">
+      <g>
+        <path d="M95.133 69.384 L103.049 62.94 Z" class="cls-5"/>
+        <path d="M103.049 62.94 L103.913 67.836 Z" class="cls-5"/>
+        <path d="M103.913 67.836 L104.575 71.594 Z" class="cls-5"/>
+        <path d="M104.575 71.594 L95.133 69.384 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M84.315 56.886 L82.693 46.809 Z" class="cls-5"/>
+        <path d="M82.693 46.809 L87.364 48.509 Z" class="cls-5"/>
+        <path d="M87.364 48.509 L90.95 49.814 Z" class="cls-5"/>
+        <path d="M90.95 49.814 L84.315 56.886 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M85.565 81.728 L93.286 88.405 Z" class="cls-5"/>
+        <path d="M93.286 88.405 L88.614 90.106 Z" class="cls-5"/>
+        <path d="M88.614 90.106 L85.029 91.411 Z" class="cls-5"/>
+        <path d="M85.029 91.411 L85.565 81.728 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M70.131 78.132 L59.925 78.284 Z" class="cls-5"/>
+        <path d="M59.925 78.284 L62.411 82.589 Z" class="cls-5"/>
+        <path d="M62.411 82.589 L64.319 85.894 Z" class="cls-5"/>
+        <path d="M64.319 85.894 L70.131 78.132 Z" class="cls-5"/>
+      </g>
+      <g>
+        <path d="M69.012 61.644 L58.956 59.898 Z" class="cls-5"/>
+        <path d="M58.956 59.898 L62.084 56.034 Z" class="cls-5"/>
+        <path d="M62.084 56.034 L64.485 53.069 Z" class="cls-5"/>
+        <path d="M64.485 53.069 L69.012 61.644 Z" class="cls-5"/>
+      </g>
+    </g>
+  </g>
+</svg>
