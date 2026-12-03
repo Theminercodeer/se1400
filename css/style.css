@@ -68,14 +68,14 @@ h4 {
 }
 
 @keyframes hero-wheel {
-    0% {background-position: 0 50%;}
-    100% {background-position: 50% 0;}
+    0% {background-position: 0 20%;}
+    100% {background-position: 20% 0;}
 }
 
 
 .hero-searchbar {
    border-radius: 1rem;
-   max-width: 40%;
+   max-width: 50%;
    margin: 2rem auto;
    display: flex;
    flex: auto;
@@ -100,16 +100,54 @@ h4 {
     color: black;
 }
 
+.small-hero-search-bar {
+    display: none;
+}
 
 .navbar {
     position: sticky;
     top: 0;
 }
 
+    #small-hero-search-btn {
+        display: none;
+    }
 
 
 @media (max-width: 400px) {
+
+
+    .hero-searchbar {
+        display: none;
+    }
+    .small-hero-search-bar {
+        background-color: yellow;
+        margin: 0 auto;
+        border-radius: 2rem;
+        justify-content: center;
+        align-content: center;
+        display: flex;
+        margin-top: 2rem;
+        font-size: 1.4rem;
+    }
+
+    .small-hero-search-bar  svg {
+        padding: 0.2rem;
+        width: 18px;
+        height: 18px;
+    }
+
+    .small-hero-search-bar:hover {
+        cursor: pointer;
+    }
+
+}
+
+@media (max-width: 700px) {
     .home-info-wrapper {
         grid-column: 1 / -1;
     }
+}
+@media (min-width: 1024px) {
+
 }

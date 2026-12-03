@@ -135,19 +135,6 @@ html {
     .navbar-content {
         font-size: 1.3rem;
     }
-
-
-    .footer {
-        background-color: black;
-        display: grid;
-        grid-column: 1 / -1;
-        bottom: 0;
-        color: var(--light-gray);
-        grid-template-columns: repeat(3, minmax(200px, 1fr));
-        gap: 1rem;
-        padding: 1.2rem;
-        margin-top: 10rem;
-    }
 }
 
 .game-list-wrapper .game-wrapper:hover {
