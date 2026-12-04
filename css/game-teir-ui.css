@@ -69,6 +69,13 @@ html {
     color: #fff;
 }
 
+.tier-info-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+
+
 .tier-info h1 {
     text-align: center;
     font-size: 2rem;
@@ -89,8 +96,8 @@ html {
 }
 
 .tier-info img {    
-    justify-self: center;
-    width: 25rem;
+    max-width: 65%;
+    height: auto;
     margin: 0 auto;
 }
 
@@ -98,6 +105,9 @@ html {
     display: grid;
     grid-column: 2 / -2;
     color: #fff;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
 
 .game-info h1 {
@@ -106,10 +116,28 @@ html {
     padding-bottom: 1rem
 }
 
+.game-info-text {
+
+}
+
 .game-info iframe {
-    margin: 0 auto;
     border-radius: 1.5rem;
-    grid-column: 1 / -1;
-    min-width: 80%;
-    height: 220px;
+    height: auto;
+    aspect-ratio: 2 / 1;
+
+}
+
+@media (max-width: 700px) {
+    .game-info {
+        grid-column: 1 / -1;
+    }
+
+
+    .game-content {
+        grid-column: 1 / -1;
+    }
+
+    .game-info {
+        grid-column: 1 / -1;
+    }
 }
