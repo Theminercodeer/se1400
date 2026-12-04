@@ -11,7 +11,8 @@ html {
 }
 
 .tier-hero {
-    background-color: #fff;
+    background: #2e2a9b;
+    background: linear-gradient(90deg,rgba(46, 42, 155, 1) 0%, rgba(131, 122, 123, 1) 53%, rgba(237, 221, 83, 1) 100%);
     grid-column: 1 / -1;
     padding: 2rem;
     display: flex;
@@ -113,7 +114,7 @@ html {
 .game-info h1 {
     text-align: center;
     font-size: 2rem;
-    padding-bottom: 1rem
+    margin-top: 1rem;
 }
 
 .game-info-text {
